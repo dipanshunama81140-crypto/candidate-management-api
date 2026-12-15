@@ -56,7 +56,31 @@ An enterprise-ready, high-performance RESTful API engineered for candidate profi
 
 ## ⚙️ Local Setup & Execution
 
+## ⚙️ Local Setup & Execution
+
 1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/dipanshunama81140-crypto/candidate-management-api.git](https://github.com/dipanshunama81140-crypto/candidate-management-api.git)
-   cd candidate-management-api
+```bash
+git clone [https://github.com/dipanshunama81140-crypto/candidate-management-api.git](https://github.com/dipanshunama81140-crypto/candidate-management-api.git)
+cd candidate-management-api
+```
+
+2. **Create a virtual environment & install dependencies:**
+```bash
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+3. **Configure environment variables:**
+Create a `.env` file in the root directory and add:
+```env
+DATABASE_URL=your_postgresql_url
+REDIS_URL=your_upstash_redis_url
+SECRET_KEY=your_jwt_secret_key
+```
+
+4. **Run the API & tests:**
+```bash
+uvicorn main:app --reload
+pytest
+```
