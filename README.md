@@ -60,8 +60,7 @@ An enterprise-ready, high-performance RESTful API engineered for candidate profi
 
 1. **Clone the repository:**
 ```bash
-git clone [https://github.com/dipanshunama81140-crypto/candidate-management-api.git](https://github.com/dipanshunama81140-crypto/candidate-management-api.git)
-cd candidate-management-api
+git clone https://github.com/dipanshunama81140-crypto/candidate-management-api.git
 ```
 
 2. **Create a virtual environment & install dependencies:**
