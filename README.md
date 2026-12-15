@@ -56,8 +56,6 @@ An enterprise-ready, high-performance RESTful API engineered for candidate profi
 
 ## ⚙️ Local Setup & Execution
 
-## ⚙️ Local Setup & Execution
-
 1. **Clone the repository:**
 ```bash
 git clone https://github.com/dipanshunama81140-crypto/candidate-management-api.git
